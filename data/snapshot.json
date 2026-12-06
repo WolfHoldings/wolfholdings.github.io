@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T23:49:44.996Z",
+  "updatedAt": "2026-12-06T05:48:44.148Z",
   "quotes": {
     "LAES": {
       "c": 3.37,
@@ -61,8 +61,8 @@
       "volume": 7414415,
       "averageVolume": 10075982,
       "marketCap": 212555218944,
-      "peTTM": 12.686478,
-      "eps": 6.73,
+      "peTTM": 12.819819,
+      "eps": 6.66,
       "divYield": 0.08299335,
       "marketState": "CLOSED",
       "extendedLabel": null
@@ -149,8 +149,8 @@
       "volume": 35566851,
       "averageVolume": 26944805,
       "marketCap": 247581179904,
-      "peTTM": 51.138355,
-      "eps": 11.42,
+      "peTTM": 55.513306,
+      "eps": 10.52,
       "divYield": 0.003267974,
       "marketState": "CLOSED",
       "extendedLabel": null
@@ -281,8 +281,8 @@
       "volume": 9445414,
       "averageVolume": 12502730,
       "marketCap": 181624193024,
-      "peTTM": 10.411616,
-      "eps": 3.96,
+      "peTTM": 10.38539,
+      "eps": 3.97,
       "divYield": 0.28138527,
       "marketState": "CLOSED",
       "extendedLabel": null
@@ -303,8 +303,8 @@
       "volume": 31988786,
       "averageVolume": 32783206,
       "marketCap": 164497784832,
-      "peTTM": 41.826088,
-      "eps": 0.69,
+      "peTTM": 41.228573,
+      "eps": 0.7,
       "divYield": 0.075918086,
       "marketState": "CLOSED",
       "extendedLabel": null
@@ -392,7 +392,7 @@
       "averageVolume": 15738941,
       "marketCap": 2818652928,
       "peTTM": null,
-      "eps": -2.07,
+      "eps": -1.75,
       "divYield": 0,
       "marketState": "CLOSED",
       "extendedLabel": null
@@ -413,8 +413,8 @@
       "volume": 110245,
       "averageVolume": 127952,
       "marketCap": 859052224,
-      "peTTM": 43.21154,
-      "eps": 1.04,
+      "peTTM": 47.80851,
+      "eps": 0.94,
       "divYield": 0.00086021505,
       "marketState": "CLOSED",
       "extendedLabel": null
@@ -436,7 +436,7 @@
       "averageVolume": 122581549,
       "marketCap": 310980640768,
       "peTTM": null,
-      "eps": -2.35,
+      "eps": -2.48,
       "divYield": 0,
       "marketState": "CLOSED",
       "extendedLabel": null
@@ -479,8 +479,8 @@
       "volume": 19584725,
       "averageVolume": 21956019,
       "marketCap": 3463834501120,
-      "peTTM": 14.712794,
-      "eps": 19.15,
+      "peTTM": 14.636364,
+      "eps": 19.25,
       "divYield": 0.0029888095,
       "marketState": "CLOSED",
       "extendedLabel": null
@@ -868,13 +868,13 @@
       "averageVolume": 1979250
     },
     "BABA": {
-      "peTTM": 12.686478,
+      "peTTM": 12.819819,
       "pbAnnual": null,
       "fiftyTwoWeekHigh": 181.1,
       "fiftyTwoWeekLow": 80.96,
       "divYield": 8.299335,
       "beta": null,
-      "eps": 6.73,
+      "eps": 6.66,
       "volume": 7414415,
       "averageVolume": 10075982
     },
@@ -912,13 +912,13 @@
       "averageVolume": 1950431
     },
     "3105.TWO": {
-      "peTTM": 51.138355,
+      "peTTM": 55.513306,
       "pbAnnual": null,
       "fiftyTwoWeekHigh": 637,
       "fiftyTwoWeekLow": 146,
       "divYield": 0.3267974,
       "beta": null,
-      "eps": 11.42,
+      "eps": 10.52,
       "volume": 35566851,
       "averageVolume": 26944805
     },
@@ -978,24 +978,24 @@
       "averageVolume": 4523460
     },
     "NVO": {
-      "peTTM": 10.411616,
+      "peTTM": 10.38539,
       "pbAnnual": null,
       "fiftyTwoWeekHigh": 64.16,
       "fiftyTwoWeekLow": 35.12,
       "divYield": 28.138527000000003,
       "beta": null,
-      "eps": 3.96,
+      "eps": 3.97,
       "volume": 9445414,
       "averageVolume": 12502730
     },
     "PFE": {
-      "peTTM": 41.826088,
+      "peTTM": 41.228573,
       "pbAnnual": null,
       "fiftyTwoWeekHigh": 31.44,
       "fiftyTwoWeekLow": 23.62,
       "divYield": 7.591808599999999,
       "beta": null,
-      "eps": 0.69,
+      "eps": 0.7,
       "volume": 31988786,
       "averageVolume": 32783206
     },
@@ -1039,18 +1039,18 @@
       "fiftyTwoWeekLow": 6.01,
       "divYield": 0,
       "beta": null,
-      "eps": -2.07,
+      "eps": -1.75,
       "volume": 15539489,
       "averageVolume": 15738941
     },
     "SMHN.DE": {
-      "peTTM": 43.21154,
+      "peTTM": 47.80851,
       "pbAnnual": null,
       "fiftyTwoWeekHigh": 118.4,
       "fiftyTwoWeekLow": 36.76,
       "divYield": 0.086021505,
       "beta": null,
-      "eps": 1.04,
+      "eps": 0.94,
       "volume": 110245,
       "averageVolume": 127952
     },
@@ -1061,7 +1061,7 @@
       "fiftyTwoWeekLow": 34.95,
       "divYield": 0,
       "beta": null,
-      "eps": -2.35,
+      "eps": -2.48,
       "volume": 109094544,
       "averageVolume": 122581549
     },
@@ -1077,13 +1077,13 @@
       "averageVolume": 35887117
     },
     "GOOG": {
-      "peTTM": 14.712794,
+      "peTTM": 14.636364,
       "pbAnnual": null,
       "fiftyTwoWeekHigh": 404.47,
       "fiftyTwoWeekLow": 260.692,
       "divYield": 0.29888095,
       "beta": null,
-      "eps": 19.15,
+      "eps": 19.25,
       "volume": 19584725,
       "averageVolume": 21956019
     },
@@ -1116,6 +1116,6 @@
     "SEK": 0.096474804,
     "GBp": 0.012987687999999999,
     "EUR": 1.0829543,
-    "CNY": 0.15026748
+    "CNY": 0.14994077
   }
 }
