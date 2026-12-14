@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T07:18:10.386Z",
+  "updatedAt": "2026-12-14T00:30:35.187Z",
   "quotes": {
     "LAES": {
       "c": 3.37,
@@ -14,7 +14,7 @@
       "exchange": "NasdaqGS",
       "fiftyTwoWeekHigh": 5.48,
       "fiftyTwoWeekLow": 0.881,
-      "volume": 28646748,
+      "volume": 29292291,
       "averageVolume": 16278393,
       "marketCap": 761824192,
       "peTTM": null,
@@ -80,13 +80,13 @@
       "exchange": "Taipei Exchange",
       "fiftyTwoWeekHigh": 1600,
       "fiftyTwoWeekLow": 360,
-      "volume": 4894253,
+      "volume": 4908778,
       "averageVolume": 10930291,
       "marketCap": 266697424896,
       "peTTM": 25.791624,
       "eps": 19.58,
       "divYield": 0.0103825135,
-      "marketState": "CLOSED",
+      "marketState": "PREPRE",
       "extendedLabel": null
     },
     "6634.TWO": {
@@ -108,7 +108,7 @@
       "peTTM": null,
       "eps": -1.66,
       "divYield": 0,
-      "marketState": "CLOSED",
+      "marketState": "PREPRE",
       "extendedLabel": null
     },
     "1560.TW": {
@@ -124,13 +124,13 @@
       "exchange": "Taiwan",
       "fiftyTwoWeekHigh": 1060,
       "fiftyTwoWeekLow": 354.5,
-      "volume": 907229,
+      "volume": 909002,
       "averageVolume": 1948938,
       "marketCap": 96358481920,
       "peTTM": 47.56189,
       "eps": 13.33,
       "divYield": 0,
-      "marketState": "CLOSED",
+      "marketState": "PREPRE",
       "extendedLabel": null
     },
     "3105.TWO": {
@@ -146,13 +146,13 @@
       "exchange": "Taipei Exchange",
       "fiftyTwoWeekHigh": 637,
       "fiftyTwoWeekLow": 166,
-      "volume": 13002042,
+      "volume": 13010716,
       "averageVolume": 27937148,
       "marketCap": 215785652224,
       "peTTM": 44.570927,
       "eps": 11.42,
       "divYield": 0.003539823,
-      "marketState": "CLOSED",
+      "marketState": "PREPRE",
       "extendedLabel": null
     },
     "6451.TW": {
@@ -168,13 +168,13 @@
       "exchange": "Taiwan",
       "fiftyTwoWeekHigh": 756,
       "fiftyTwoWeekLow": 145,
-      "volume": 650257,
+      "volume": 650459,
       "averageVolume": 1656111,
       "marketCap": 23837132800,
       "peTTM": 818,
       "eps": 0.25,
       "divYield": 0,
-      "marketState": "CLOSED",
+      "marketState": "PREPRE",
       "extendedLabel": null
     },
     "SIVE.ST": {
@@ -196,7 +196,7 @@
       "peTTM": null,
       "eps": -0.74,
       "divYield": 0,
-      "marketState": "CLOSED",
+      "marketState": "PREPRE",
       "extendedLabel": null
     },
     "IQE.L": {
@@ -218,7 +218,7 @@
       "peTTM": null,
       "eps": -0.02,
       "divYield": 0,
-      "marketState": "CLOSED",
+      "marketState": "PREPRE",
       "extendedLabel": null
     },
     "VITL": {
@@ -234,7 +234,7 @@
       "exchange": "NasdaqGM",
       "fiftyTwoWeekHigh": 36.095,
       "fiftyTwoWeekLow": 7.95,
-      "volume": 1190625,
+      "volume": 1194591,
       "averageVolume": 1879528,
       "marketCap": 386853440,
       "peTTM": null,
@@ -256,7 +256,7 @@
       "exchange": "NasdaqGS",
       "fiftyTwoWeekHigh": 359.67,
       "fiftyTwoWeekLow": 190.12,
-      "volume": 8826073,
+      "volume": 9048907,
       "averageVolume": 4685893,
       "marketCap": 80910786560,
       "peTTM": 11.378762,
@@ -344,7 +344,7 @@
       "exchange": "NasdaqCM",
       "fiftyTwoWeekHigh": 18.71,
       "fiftyTwoWeekLow": 2.41,
-      "volume": 3050116,
+      "volume": 3051480,
       "averageVolume": 3658265,
       "marketCap": 458991648,
       "peTTM": null,
@@ -372,7 +372,7 @@
       "peTTM": 57.6875,
       "eps": 0.32,
       "divYield": 0,
-      "marketState": "CLOSED",
+      "marketState": "PREPRE",
       "extendedLabel": null
     },
     "USAR": {
@@ -388,7 +388,7 @@
       "exchange": "NasdaqGM",
       "fiftyTwoWeekHigh": 32.8,
       "fiftyTwoWeekLow": 6.01,
-      "volume": 17440319,
+      "volume": 17503160,
       "averageVolume": 15742179,
       "marketCap": 2394541312,
       "peTTM": null,
@@ -416,7 +416,7 @@
       "peTTM": 42.21154,
       "eps": 1.04,
       "divYield": 0.0009033424,
-      "marketState": "CLOSED",
+      "marketState": "PREPRE",
       "extendedLabel": null
     },
     "INTC": {
@@ -432,7 +432,7 @@
       "exchange": "NasdaqGS",
       "fiftyTwoWeekHigh": 142.35,
       "fiftyTwoWeekLow": 34.95,
-      "volume": 79986343,
+      "volume": 80294830,
       "averageVolume": 120491462,
       "marketCap": 290464759808,
       "peTTM": null,
@@ -454,7 +454,7 @@
       "exchange": "NasdaqGS",
       "fiftyTwoWeekHigh": 498.83,
       "fiftyTwoWeekLow": 297.38,
-      "volume": 31088557,
+      "volume": 31272601,
       "averageVolume": 36488498,
       "marketCap": 1380184621056,
       "peTTM": 387.9667,
@@ -476,7 +476,7 @@
       "exchange": "NasdaqGS",
       "fiftyTwoWeekHigh": 404.47,
       "fiftyTwoWeekLow": 259.08,
-      "volume": 29124586,
+      "volume": 29698891,
       "averageVolume": 22315325,
       "marketCap": 3255450992640,
       "peTTM": 14.017999,
@@ -489,7 +489,7 @@
       "c": 93.31,
       "d": 0.5299988,
       "dp": 0.5712425,
-      "o": 90.76,
+      "o": 92.16,
       "h": 94.01,
       "l": 92.16,
       "pc": 92.78,
@@ -498,20 +498,20 @@
       "exchange": "Shenzhen",
       "fiftyTwoWeekHigh": 95.99,
       "fiftyTwoWeekLow": 71.77,
-      "volume": 29942141,
+      "volume": 30063641,
       "averageVolume": 30544680,
-      "marketCap": 711990837248,
+      "marketCap": 698156449792,
       "peTTM": 14.881977,
       "eps": 6.27,
       "divYield": 0.0463462,
-      "marketState": "CLOSED",
+      "marketState": "PREPRE",
       "extendedLabel": null
     },
     "300782.SZ": {
       "c": 49.32,
       "d": -1.3400002,
       "dp": -2.645085,
-      "o": 53.2,
+      "o": 49.2,
       "h": 49.58,
       "l": 48.02,
       "pc": 50.66,
@@ -520,13 +520,13 @@
       "exchange": "Shenzhen",
       "fiftyTwoWeekHigh": 144.9,
       "fiftyTwoWeekLow": 46,
-      "volume": 8749490,
+      "volume": 8752990,
       "averageVolume": 9432136,
       "marketCap": 28358359040,
       "peTTM": null,
       "eps": -1.61,
       "divYield": 0,
-      "marketState": "CLOSED",
+      "marketState": "PREPRE",
       "extendedLabel": null
     }
   },
@@ -826,7 +826,7 @@
       "exchange": "Shenzhen",
       "weburl": null,
       "currency": "CNY",
-      "marketCap": 711990837248,
+      "marketCap": 698156449792,
       "ipo": null,
       "ticker": null
     },
@@ -853,7 +853,7 @@
       "divYield": 0,
       "beta": null,
       "eps": -0.2,
-      "volume": 28646748,
+      "volume": 29292291,
       "averageVolume": 16278393
     },
     "COHX": {
@@ -886,7 +886,7 @@
       "divYield": 1.03825135,
       "beta": null,
       "eps": 19.58,
-      "volume": 4894253,
+      "volume": 4908778,
       "averageVolume": 10930291
     },
     "6634.TWO": {
@@ -908,7 +908,7 @@
       "divYield": 0,
       "beta": null,
       "eps": 13.33,
-      "volume": 907229,
+      "volume": 909002,
       "averageVolume": 1948938
     },
     "3105.TWO": {
@@ -919,7 +919,7 @@
       "divYield": 0.3539823,
       "beta": null,
       "eps": 11.42,
-      "volume": 13002042,
+      "volume": 13010716,
       "averageVolume": 27937148
     },
     "6451.TW": {
@@ -930,7 +930,7 @@
       "divYield": 0,
       "beta": null,
       "eps": 0.25,
-      "volume": 650257,
+      "volume": 650459,
       "averageVolume": 1656111
     },
     "SIVE.ST": {
@@ -963,7 +963,7 @@
       "divYield": 0,
       "beta": null,
       "eps": -0.56,
-      "volume": 1190625,
+      "volume": 1194591,
       "averageVolume": 1879528
     },
     "ADBE": {
@@ -974,7 +974,7 @@
       "divYield": 0,
       "beta": null,
       "eps": 18.27,
-      "volume": 8826073,
+      "volume": 9048907,
       "averageVolume": 4685893
     },
     "NVO": {
@@ -1018,7 +1018,7 @@
       "divYield": 0,
       "beta": null,
       "eps": -0.08,
-      "volume": 3050116,
+      "volume": 3051480,
       "averageVolume": 3658265
     },
     "TPRO.MI": {
@@ -1040,7 +1040,7 @@
       "divYield": 0,
       "beta": null,
       "eps": -1.64,
-      "volume": 17440319,
+      "volume": 17503160,
       "averageVolume": 15742179
     },
     "SMHN.DE": {
@@ -1062,7 +1062,7 @@
       "divYield": 0,
       "beta": null,
       "eps": -2.35,
-      "volume": 79986343,
+      "volume": 80294830,
       "averageVolume": 120491462
     },
     "TSLA": {
@@ -1073,7 +1073,7 @@
       "divYield": 0,
       "beta": null,
       "eps": 0.9,
-      "volume": 31088557,
+      "volume": 31272601,
       "averageVolume": 36488498
     },
     "GOOG": {
@@ -1084,7 +1084,7 @@
       "divYield": 0.32048894,
       "beta": null,
       "eps": 18.89,
-      "volume": 29124586,
+      "volume": 29698891,
       "averageVolume": 22315325
     },
     "000333.SZ": {
@@ -1095,7 +1095,7 @@
       "divYield": 4.63462,
       "beta": null,
       "eps": 6.27,
-      "volume": 29942141,
+      "volume": 30063641,
       "averageVolume": 30544680
     },
     "300782.SZ": {
@@ -1106,16 +1106,16 @@
       "divYield": 0,
       "beta": null,
       "eps": -1.61,
-      "volume": 8749490,
+      "volume": 8752990,
       "averageVolume": 9432136
     }
   },
   "fxRates": {
     "USD": 1,
-    "TWD": 0.030263597,
-    "SEK": 0.09574875,
+    "TWD": 0.030276425,
+    "SEK": 0.09576049,
     "GBp": 0.012917894000000001,
-    "EUR": 1.0790979,
-    "CNY": 0.1497858
+    "EUR": 1.0789814,
+    "CNY": 0.14969388
   }
 }
