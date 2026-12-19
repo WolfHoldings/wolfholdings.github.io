@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T20:52:39.341Z",
+  "updatedAt": "2026-12-19T23:42:56.324Z",
   "quotes": {
     "LAES": {
       "c": 3.26,
@@ -457,8 +457,8 @@
       "volume": 57128895,
       "averageVolume": 36500976,
       "marketCap": 1554738315264,
-      "peTTM": 437.03333,
-      "eps": 0.9,
+      "peTTM": 414.03156,
+      "eps": 0.95,
       "divYield": 0,
       "marketState": "CLOSED",
       "extendedLabel": null
@@ -1066,13 +1066,13 @@
       "averageVolume": 119409534
     },
     "TSLA": {
-      "peTTM": 437.03333,
+      "peTTM": 414.03156,
       "pbAnnual": null,
       "fiftyTwoWeekHigh": 498.83,
       "fiftyTwoWeekLow": 297.38,
       "divYield": 0,
       "beta": null,
-      "eps": 0.9,
+      "eps": 0.95,
       "volume": 57128895,
       "averageVolume": 36500976
     },
