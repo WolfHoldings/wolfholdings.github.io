@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T11:38:00.543Z",
+  "updatedAt": "2026-12-20T16:49:23.038Z",
   "quotes": {
     "LAES": {
       "c": 3.26,
@@ -86,7 +86,7 @@
       "peTTM": 27.017365,
       "eps": 19.58,
       "divYield": 0.010694183,
-      "marketState": "CLOSED",
+      "marketState": "PREPRE",
       "extendedLabel": null
     },
     "6634.TWO": {
@@ -108,7 +108,7 @@
       "peTTM": null,
       "eps": -1.66,
       "divYield": 0,
-      "marketState": "CLOSED",
+      "marketState": "PREPRE",
       "extendedLabel": null
     },
     "1560.TW": {
@@ -130,7 +130,7 @@
       "peTTM": 46.511627,
       "eps": 13.33,
       "divYield": 0,
-      "marketState": "CLOSED",
+      "marketState": "PREPRE",
       "extendedLabel": null
     },
     "3105.TWO": {
@@ -152,7 +152,7 @@
       "peTTM": 51.313484,
       "eps": 11.42,
       "divYield": 0.0034188034,
-      "marketState": "CLOSED",
+      "marketState": "PREPRE",
       "extendedLabel": null
     },
     "6451.TW": {
@@ -174,7 +174,7 @@
       "peTTM": 814,
       "eps": 0.25,
       "divYield": 0,
-      "marketState": "CLOSED",
+      "marketState": "PREPRE",
       "extendedLabel": null
     },
     "SIVE.ST": {
@@ -504,7 +504,7 @@
       "peTTM": 14.8803835,
       "eps": 6.27,
       "divYield": 0.046471417,
-      "marketState": "CLOSED",
+      "marketState": "PREPRE",
       "extendedLabel": null
     },
     "300782.SZ": {
@@ -526,7 +526,7 @@
       "peTTM": null,
       "eps": -1.57,
       "divYield": 0,
-      "marketState": "CLOSED",
+      "marketState": "PREPRE",
       "extendedLabel": null
     }
   },
@@ -1116,6 +1116,6 @@
     "SEK": 0.09487756,
     "GBp": 0.012772045000000001,
     "EUR": 1.0668943,
-    "CNY": 0.14917803
+    "CNY": 0.14919807
   }
 }
