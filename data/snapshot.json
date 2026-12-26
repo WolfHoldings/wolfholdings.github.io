@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T00:53:46.526Z",
+  "updatedAt": "2026-12-26T09:25:45.149Z",
   "quotes": {
     "LAES": {
       "c": 2.36,
@@ -499,7 +499,7 @@
       "fiftyTwoWeekHigh": 96.6,
       "fiftyTwoWeekLow": 71.77,
       "volume": 19739818,
-      "averageVolume": 30245305,
+      "averageVolume": 30070213,
       "marketCap": 716038733824,
       "peTTM": 15.263158,
       "eps": 6.27,
@@ -521,10 +521,10 @@
       "fiftyTwoWeekHigh": 144.9,
       "fiftyTwoWeekLow": 44.92,
       "volume": 6628290,
-      "averageVolume": 8832741,
+      "averageVolume": 8796000,
       "marketCap": 25885915136,
       "peTTM": null,
-      "eps": -1.55,
+      "eps": -1.61,
       "divYield": 0,
       "marketState": "CLOSED",
       "extendedLabel": null
@@ -1096,7 +1096,7 @@
       "beta": null,
       "eps": 6.27,
       "volume": 19739818,
-      "averageVolume": 30245305
+      "averageVolume": 30070213
     },
     "300782.SZ": {
       "peTTM": null,
@@ -1105,9 +1105,9 @@
       "fiftyTwoWeekLow": 44.92,
       "divYield": 0,
       "beta": null,
-      "eps": -1.55,
+      "eps": -1.61,
       "volume": 6628290,
-      "averageVolume": 8832741
+      "averageVolume": 8796000
     }
   },
   "fxRates": {
@@ -1116,6 +1116,6 @@
     "SEK": 0.09527167,
     "GBp": 0.012796396000000002,
     "EUR": 1.0704346,
-    "CNY": 0.14989582
+    "CNY": 0.14969388
   }
 }
