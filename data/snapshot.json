@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T19:25:38.792Z",
+  "updatedAt": "2026-12-28T00:33:57.421Z",
   "quotes": {
     "LAES": {
       "c": 2.36,
@@ -196,7 +196,7 @@
       "peTTM": null,
       "eps": -0.78,
       "divYield": 0,
-      "marketState": "CLOSED",
+      "marketState": "PREPRE",
       "extendedLabel": null
     },
     "IQE.L": {
@@ -372,7 +372,7 @@
       "peTTM": 61.59375,
       "eps": 0.32,
       "divYield": 0,
-      "marketState": "CLOSED",
+      "marketState": "PREPRE",
       "extendedLabel": null
     },
     "USAR": {
@@ -416,7 +416,7 @@
       "peTTM": 41.942307,
       "eps": 1.04,
       "divYield": 0.0009225092,
-      "marketState": "CLOSED",
+      "marketState": "PREPRE",
       "extendedLabel": null
     },
     "INTC": {
@@ -1112,9 +1112,9 @@
   },
   "fxRates": {
     "USD": 1,
-    "TWD": 0.03028651,
-    "SEK": 0.09527439,
-    "GBp": 0.012796396000000002,
+    "TWD": 0.030283758,
+    "SEK": 0.0953298,
+    "GBp": 0.012791158,
     "EUR": 1.0704346,
     "CNY": 0.14969388
   }
